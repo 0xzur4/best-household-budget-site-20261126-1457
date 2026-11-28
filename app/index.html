@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Copper Pot is a household budget site for the Moreau family: track income and spending, set limits per category, watch bills and savings goals, all offline in your browser.">
+<meta name="theme-color" content="#1e4d3b">
+<title>Copper Pot — Household Budget</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip-link" href="#view">Skip to main content</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="#/" aria-label="Copper Pot home">
+      <span class="brand-mark" aria-hidden="true">&#9679;</span>
+      <span class="brand-text"><strong>Copper Pot</strong><span class="brand-sub">Household Budget</span></span>
+    </a>
+    <nav class="site-nav" aria-label="Sections">
+      <a href="#/" data-nav="dashboard">Dashboard</a>
+      <a href="#/transactions" data-nav="transactions">Transactions</a>
+      <a href="#/budgets" data-nav="budgets">Budgets</a>
+      <a href="#/bills" data-nav="bills">Bills &amp; Goals</a>
+      <a href="#/reports" data-nav="reports">Reports</a>
+      <a href="#/manage" data-nav="manage">Manage data</a>
+    </nav>
+    <p class="header-month" id="header-month" aria-label="Budget month">November 2026</p>
+  </div>
+</header>
+<main id="view" class="view" tabindex="-1"></main>
+<noscript><p style="max-width:1080px;margin:0 auto;padding:1rem">Copper Pot needs JavaScript turned on: the budget, charts, and forms are all computed in your browser, and nothing is sent anywhere.</p></noscript>
+<footer class="site-footer">
+  <p><strong>Copper Pot</strong> keeps the Moreau household budget. Your data never leaves this browser: it is stored on this device only, in local storage. No account, no network, no tracking.</p>
+  <p class="footer-note">Sample data for November 2026 is loaded so every page works at once. Change it, delete it, or reset it from <a href="#/manage">Manage data</a>.</p>
+</footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
